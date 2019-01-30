@@ -3,16 +3,17 @@
 ***
 ## Charger
 ### Global Rules
-* Set lower than solar charge max voltage
-* prioritize solar charger
-* in manual charge mode to charge to full regardless of solar
-* if battery is below 40% AC charge to kick in to 60% during daylight and after daylight to full if at night and drops below 40% to charge
-* during daylight monitor amp hr meter if negative by ? the ac charge or solar  charge to bring amp hr back to even
+* Solar charger to turn on when battery SOC drops below 75%
+* When AC is plugged in if battery below 75% SOC charge to full once until AC power is cycled
+* During daytime if SOC drops below 60% turn AC charging on to full
+* During nighttime if SOC drops below 40% turn AC charging on to 80%
+* During daylight monitor amp hr meter if negative by ? the ac charge or solar  charge to bring amp hr back to even
+* under 30% start generator to  full charge or auto shutdown limit
 ### Charger States
 * Solar charging AC float
   * Charger relay on
   * Solar charger set to bulk voltage 
-  * Ac charger need to be set to be funny hahah?
+  * Ac charger need to be set to follow solar voltage -1volt
   * Monitor SOC for full
 * Solar and AC floating
   * Charger relay off
@@ -27,10 +28,6 @@
   * Inverter charging set to bulk voltage
   * Monitor SOC for full
   
-
-
-
-
 ***
 
 ## Battery Protection
@@ -49,8 +46,12 @@
 
 ***
 
+## Ac Charger
+* in manual charge mode to charge to full regardless of solar
+
+***
+
 ## Generator
 * manual charge only starts charging below 75%
-* under 30% start generator to  full charge or auto shutdown limit
 * Inverter charge system can be disabled manually if full generator draw is required for tool
 
