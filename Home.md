@@ -2,5 +2,5 @@
 
 ***
 
-[Components]
-[Interface]
+[[Components]]
+[[Interface]]
