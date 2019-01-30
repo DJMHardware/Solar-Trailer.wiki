@@ -10,4 +10,4 @@
 
 ***
 
-[[Charger Logic]]
+[[Control Logic]]
