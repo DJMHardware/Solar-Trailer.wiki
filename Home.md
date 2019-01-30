@@ -2,5 +2,5 @@
 
 ***
 
-## Battery
-### Components
+[Components]
+[Interface]
