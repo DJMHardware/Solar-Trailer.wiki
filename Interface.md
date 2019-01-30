@@ -1,4 +1,7 @@
 # Interface
+
+***
+
 ## Standard User Set Inputs
 ### Logic
 * Search mode plugged in or sunny on, auto off at night
@@ -16,6 +19,7 @@
 * Interior lighting motion timeout
 
 ***
+
 ## Advances User Set Inputs
 ### Logic
 ### Values
