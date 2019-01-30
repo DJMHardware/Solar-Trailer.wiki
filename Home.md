@@ -58,3 +58,7 @@
 ## 12 volt system / charger
 ### Logic
 ### Exposed values
+* Current draw
+* Voltage draw 
+* 12v load status
+* Load switching
