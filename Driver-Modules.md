@@ -1,5 +1,6 @@
 # Driver Modules
 ## Inverter
+[[Inverter Module]]
 ## Battery Management System
 ## AC charger
 ## Solar Charger
